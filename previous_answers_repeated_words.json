@@ -600,6 +600,30 @@
     ]
   },
   {
+    "word": "SPICY",
+    "count": 2,
+    "numbers": [
+      103,
+      1985
+    ],
+    "dates": [
+      "2021-09-30",
+      "2026-11-25"
+    ],
+    "records": [
+      {
+        "number": 103,
+        "word": "SPICY",
+        "date": "2021-09-30"
+      },
+      {
+        "number": 1985,
+        "word": "SPICY",
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  {
     "word": "SQUAD",
     "count": 2,
     "numbers": [
