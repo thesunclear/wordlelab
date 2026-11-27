@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 1986,
-  "updatedThroughDate": "2026-11-26",
+  "updatedThrough": 1987,
+  "updatedThroughDate": "2026-11-27",
   "answers": [
     {
       "number": 0,
@@ -9956,6 +9956,11 @@
       "number": 1986,
       "word": "TENSE",
       "date": "2026-11-26"
+    },
+    {
+      "number": 1987,
+      "word": "SHEAF",
+      "date": "2026-11-27"
     }
   ]
 }
