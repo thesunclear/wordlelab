@@ -5,6 +5,7 @@ import datetime as dt
 import json
 import re
 import sys
+import time
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -49,12 +50,22 @@ def parse_existing(path):
     return records, by_day, duplicates
 
 
-def nyt_record(date):
+def nyt_record_once(date):
     data = get_json(NYT.format(date=date))
     if data.get('print_date') != date:
         raise ValueError('NYT print_date mismatch')
     return valid_record(data['days_since_launch'], date, data['solution'])
 
+
+def nyt_record(date):
+    for attempt in range(1, 4):
+        try:
+            return nyt_record_once(date)
+        except Exception as exc:
+            if attempt == 3:
+                raise
+            print(f'RETRY {date}: attempt {attempt}/3 failed: {exc}', flush=True)
+            time.sleep(2 * attempt)
 
 
 def main():
@@ -78,9 +89,15 @@ def main():
     fixture = json.loads(Path(args.fixture).read_text()) if args.fixture else None
 
     additions, conflicts, errors, matched = [], [], [], 0
+    skipped = 0
     date = start
     while date <= end:
         key = date.isoformat()
+        if by_day.get(key):
+            skipped += 1
+            print(f'SKIP {key}: already stored {sorted(by_day[key])}')
+            date += dt.timedelta(days=1)
+            continue
         try:
             primary = (valid_record((date - START).days, key, fixture['nyt'][key])
                        if fixture is not None and key in fixture['nyt'] else
@@ -119,6 +136,7 @@ def main():
             'source': 'NYT',
             'range': {'start': start.isoformat(), 'end': end.isoformat()},
             'existing_records': len(records),
+            'skipped_existing_dates': skipped,
             'proposed_additions': [
                 {'number': n, 'date': d, 'word': w} for n, d, w in additions
             ],
@@ -128,13 +146,13 @@ def main():
             ],
             'fetch_errors': [{'date': d, 'error': err} for d, err in errors],
             'existing_duplicate_lines': len(duplicates),
-            'note': 'Proposals are not committed. Review errors and conflicts.'
+            'note': 'Existing dates are not rechecked against NYT. Proposals are not committed by this script.'
         }
         (output / 'verification_report.json').write_text(
             json.dumps(report, indent=2) + '\n', encoding='utf-8'
         )
         print(f'PREVIEW FILES: {output}')
-    print(f'SUMMARY matched={matched} proposed={len(additions)} review={len(conflicts)} fetch_errors={len(errors)}')
+    print(f'SUMMARY skipped={skipped} matched={matched} proposed={len(additions)} review={len(conflicts)} fetch_errors={len(errors)}')
     print('PREVIEW ONLY: repository files unchanged; no commits made')
     # Nonzero exit signals the operator to inspect the run; it never changes files.
     return 1 if conflicts or errors or duplicates else 0
