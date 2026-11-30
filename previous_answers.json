@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 1989,
-  "updatedThroughDate": "2026-11-29",
+  "updatedThrough": 1990,
+  "updatedThroughDate": "2026-11-30",
   "answers": [
     {
       "number": 0,
@@ -9971,6 +9971,11 @@
       "number": 1989,
       "word": "PEONY",
       "date": "2026-11-29"
+    },
+    {
+      "number": 1990,
+      "word": "WORTH",
+      "date": "2026-11-30"
     }
   ]
 }
