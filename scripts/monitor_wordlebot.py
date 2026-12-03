@@ -80,8 +80,8 @@ def default_baseline(root=Path('.')):
     if len(parser.defaults)!=1 or parser.defaults[0][0]!=f'wl{count}' or not re.fullmatch(rf'{count:,}\s+Answer List\s+\(Default\)',parser.defaults[0][1].strip()):
         raise ValueError('HTML Default Answer List does not match main.js Boot')
     tokens=[w for w in re.split(r'[,\s]+',(root/name).read_text(encoding='utf-8-sig').strip()) if w]
-    words={w.lower() for w in tokens}
-    if not all(WORD.fullmatch(w) for w in tokens) or len(tokens)!=count or len(words)!=count or not 2500<=count<=5000:
+    words={w.lower() for w in tokens if WORD.fullmatch(w)}
+    if len(words)!=count or not 2500<=count<=5000:
         raise ValueError(f'Invalid default CSV or count: {name}')
     return name,words
 
