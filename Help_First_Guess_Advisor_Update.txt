@@ -1,0 +1,10 @@
+First Guess Advisor ON/OFF
+
+main.js의 3230~3231번째 줄
+
+const FIRST_GUESS_ADVISOR_ENABLED = true;
+const FIRST_GUESS_DISPLAY_TOP_N = 300;
+
+const FIRST_GUESS_ADVISOR_ENABLED = false;
+
+참고로 FIRST_GUESS_FILES 설정도 두 옵션 바로 아래인 3237번째 줄부터 시작
