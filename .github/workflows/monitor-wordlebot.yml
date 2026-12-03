@@ -1,0 +1,53 @@
+name: WordleBot Answer List Monitor
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: 'Send a test failure notification (does not update monitor state)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: wordlebot-list-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore last observed list
+        uses: actions/cache/restore@v4
+        with:
+          path: .monitor-state
+          key: wordlebot-monitor-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            wordlebot-monitor-v1-
+      - name: Check WordleBot list
+        id: check
+        env:
+          TEST_ALERT: ${{ inputs.test_alert || false }}
+        run: python scripts/monitor_wordlebot.py
+      - name: Upload complete list and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: wordlebot-wordlist-${{ github.run_id }}
+          path: monitor-report/
+          retention-days: 90
+      - name: Save last observed list
+        if: ${{ !inputs.test_alert }}
+        uses: actions/cache/save@v4
+        with:
+          path: .monitor-state
+          key: wordlebot-monitor-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Notify via GitHub Actions failure
+        if: steps.check.outputs.alert == 'true'
+        run: |
+          echo '::error::WordleBot list change or test alert. See Job Summary and Artifacts.'
+          exit 1
