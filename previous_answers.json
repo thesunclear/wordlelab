@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 1996,
-  "updatedThroughDate": "2026-12-06",
+  "updatedThrough": 1997,
+  "updatedThroughDate": "2026-12-07",
   "answers": [
     {
       "number": 0,
@@ -10006,6 +10006,11 @@
       "number": 1996,
       "word": "RALLY",
       "date": "2026-12-06"
+    },
+    {
+      "number": 1997,
+      "word": "DIODE",
+      "date": "2026-12-07"
     }
   ]
 }
