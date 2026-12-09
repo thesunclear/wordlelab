@@ -552,6 +552,30 @@
     ]
   },
   {
+    "word": "QUIET",
+    "count": 2,
+    "numbers": [
+      16,
+      1999
+    ],
+    "dates": [
+      "2021-07-05",
+      "2026-12-09"
+    ],
+    "records": [
+      {
+        "number": 16,
+        "word": "QUIET",
+        "date": "2021-07-05"
+      },
+      {
+        "number": 1999,
+        "word": "QUIET",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
     "word": "SANDY",
     "count": 2,
     "numbers": [

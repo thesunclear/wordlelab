@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 1998,
-  "updatedThroughDate": "2026-12-08",
+  "updatedThrough": 1999,
+  "updatedThroughDate": "2026-12-09",
   "answers": [
     {
       "number": 0,
@@ -10016,6 +10016,11 @@
       "number": 1998,
       "word": "SMOKY",
       "date": "2026-12-08"
+    },
+    {
+      "number": 1999,
+      "word": "QUIET",
+      "date": "2026-12-09"
     }
   ]
 }
