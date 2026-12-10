@@ -1,9 +1,9 @@
 {
-  "totalRecords": 2004,
-  "uniqueWords": 1971,
-  "uniquePuzzleNumbers": 2000,
-  "updatedThrough": 1999,
-  "updatedThroughDate": "2026-12-09",
+  "totalRecords": 2005,
+  "uniqueWords": 1972,
+  "uniquePuzzleNumbers": 2001,
+  "updatedThrough": 2000,
+  "updatedThroughDate": "2026-12-10",
   "repeatedWordCount": 33,
   "multiAnswerNumberCount": 4
 }
