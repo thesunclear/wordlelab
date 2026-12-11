@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2000,
-  "updatedThroughDate": "2026-12-10",
+  "updatedThrough": 2001,
+  "updatedThroughDate": "2026-12-11",
   "answers": [
     {
       "number": 0,
@@ -10026,6 +10026,11 @@
       "number": 2000,
       "word": "SAPPY",
       "date": "2026-12-10"
+    },
+    {
+      "number": 2001,
+      "word": "ZILCH",
+      "date": "2026-12-11"
     }
   ]
 }
