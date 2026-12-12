@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2001,
-  "updatedThroughDate": "2026-12-11",
+  "updatedThrough": 2002,
+  "updatedThroughDate": "2026-12-12",
   "answers": [
     {
       "number": 0,
@@ -10031,6 +10031,11 @@
       "number": 2001,
       "word": "ZILCH",
       "date": "2026-12-11"
+    },
+    {
+      "number": 2002,
+      "word": "AGAVE",
+      "date": "2026-12-12"
     }
   ]
 }
