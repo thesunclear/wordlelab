@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2003,
-  "updatedThroughDate": "2026-12-13",
+  "updatedThrough": 2004,
+  "updatedThroughDate": "2026-12-14",
   "answers": [
     {
       "number": 0,
@@ -10041,6 +10041,11 @@
       "number": 2003,
       "word": "REMAP",
       "date": "2026-12-13"
+    },
+    {
+      "number": 2004,
+      "word": "VISTA",
+      "date": "2026-12-14"
     }
   ]
 }
