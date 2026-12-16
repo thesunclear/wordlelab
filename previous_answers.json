@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2004,
-  "updatedThroughDate": "2026-12-14",
+  "updatedThrough": 2005,
+  "updatedThroughDate": "2026-12-15",
   "answers": [
     {
       "number": 0,
@@ -10046,6 +10046,11 @@
       "number": 2004,
       "word": "VISTA",
       "date": "2026-12-14"
+    },
+    {
+      "number": 2005,
+      "word": "AFIRE",
+      "date": "2026-12-15"
     }
   ]
 }
