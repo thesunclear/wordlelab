@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2007,
-  "updatedThroughDate": "2026-12-17",
+  "updatedThrough": 2008,
+  "updatedThroughDate": "2026-12-18",
   "answers": [
     {
       "number": 0,
@@ -10061,6 +10061,11 @@
       "number": 2007,
       "word": "VROOM",
       "date": "2026-12-17"
+    },
+    {
+      "number": 2008,
+      "word": "TREAD",
+      "date": "2026-12-18"
     }
   ]
 }
