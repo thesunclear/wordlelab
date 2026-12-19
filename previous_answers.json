@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2008,
-  "updatedThroughDate": "2026-12-18",
+  "updatedThrough": 2009,
+  "updatedThroughDate": "2026-12-19",
   "answers": [
     {
       "number": 0,
@@ -10066,6 +10066,11 @@
       "number": 2008,
       "word": "TREAD",
       "date": "2026-12-18"
+    },
+    {
+      "number": 2009,
+      "word": "STUCK",
+      "date": "2026-12-19"
     }
   ]
 }
