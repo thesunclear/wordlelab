@@ -264,6 +264,30 @@
     ]
   },
   {
+    "word": "DOZEN",
+    "count": 2,
+    "numbers": [
+      129,
+      2012
+    ],
+    "dates": [
+      "2021-10-26",
+      "2026-12-22"
+    ],
+    "records": [
+      {
+        "number": 129,
+        "word": "DOZEN",
+        "date": "2021-10-26"
+      },
+      {
+        "number": 2012,
+        "word": "DOZEN",
+        "date": "2026-12-22"
+      }
+    ]
+  },
+  {
     "word": "FEIGN",
     "count": 2,
     "numbers": [

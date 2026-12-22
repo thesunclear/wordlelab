@@ -1,9 +1,9 @@
 {
-  "totalRecords": 2016,
+  "totalRecords": 2017,
   "uniqueWords": 1983,
-  "uniquePuzzleNumbers": 2012,
-  "updatedThrough": 2011,
-  "updatedThroughDate": "2026-12-21",
-  "repeatedWordCount": 33,
+  "uniquePuzzleNumbers": 2013,
+  "updatedThrough": 2012,
+  "updatedThroughDate": "2026-12-22",
+  "repeatedWordCount": 34,
   "multiAnswerNumberCount": 4
 }

@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2011,
-  "updatedThroughDate": "2026-12-21",
+  "updatedThrough": 2012,
+  "updatedThroughDate": "2026-12-22",
   "answers": [
     {
       "number": 0,
@@ -10081,6 +10081,11 @@
       "number": 2011,
       "word": "FLUSH",
       "date": "2026-12-21"
+    },
+    {
+      "number": 2012,
+      "word": "DOZEN",
+      "date": "2026-12-22"
     }
   ]
 }
