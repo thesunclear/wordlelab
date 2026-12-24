@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2013,
-  "updatedThroughDate": "2026-12-23",
+  "updatedThrough": 2014,
+  "updatedThroughDate": "2026-12-24",
   "answers": [
     {
       "number": 0,
@@ -10091,6 +10091,11 @@
       "number": 2013,
       "word": "HEDGE",
       "date": "2026-12-23"
+    },
+    {
+      "number": 2014,
+      "word": "ABODE",
+      "date": "2026-12-24"
     }
   ]
 }
