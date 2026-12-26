@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2015,
-  "updatedThroughDate": "2026-12-25",
+  "updatedThrough": 2016,
+  "updatedThroughDate": "2026-12-26",
   "answers": [
     {
       "number": 0,
@@ -10101,6 +10101,11 @@
       "number": 2015,
       "word": "SWIFT",
       "date": "2026-12-25"
+    },
+    {
+      "number": 2016,
+      "word": "REACT",
+      "date": "2026-12-26"
     }
   ]
 }

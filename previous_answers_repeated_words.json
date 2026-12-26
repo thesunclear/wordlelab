@@ -600,6 +600,30 @@
     ]
   },
   {
+    "word": "REACT",
+    "count": 2,
+    "numbers": [
+      28,
+      2016
+    ],
+    "dates": [
+      "2021-07-17",
+      "2026-12-26"
+    ],
+    "records": [
+      {
+        "number": 28,
+        "word": "REACT",
+        "date": "2021-07-17"
+      },
+      {
+        "number": 2016,
+        "word": "REACT",
+        "date": "2026-12-26"
+      }
+    ]
+  },
+  {
     "word": "SANDY",
     "count": 2,
     "numbers": [
