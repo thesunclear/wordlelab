@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2017,
-  "updatedThroughDate": "2026-12-27",
+  "updatedThrough": 2018,
+  "updatedThroughDate": "2026-12-28",
   "answers": [
     {
       "number": 0,
@@ -10111,6 +10111,11 @@
       "number": 2017,
       "word": "GUILT",
       "date": "2026-12-27"
+    },
+    {
+      "number": 2018,
+      "word": "SLEET",
+      "date": "2026-12-28"
     }
   ]
 }
