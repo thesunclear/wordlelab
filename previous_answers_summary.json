@@ -1,9 +1,9 @@
 {
-  "totalRecords": 2025,
-  "uniqueWords": 1990,
-  "uniquePuzzleNumbers": 2021,
-  "updatedThrough": 2020,
-  "updatedThroughDate": "2026-12-30",
+  "totalRecords": 2026,
+  "uniqueWords": 1991,
+  "uniquePuzzleNumbers": 2022,
+  "updatedThrough": 2021,
+  "updatedThroughDate": "2026-12-31",
   "repeatedWordCount": 35,
   "multiAnswerNumberCount": 4
 }

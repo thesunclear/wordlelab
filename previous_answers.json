@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2020,
-  "updatedThroughDate": "2026-12-30",
+  "updatedThrough": 2021,
+  "updatedThroughDate": "2026-12-31",
   "answers": [
     {
       "number": 0,
@@ -10126,6 +10126,11 @@
       "number": 2020,
       "word": "TIMID",
       "date": "2026-12-30"
+    },
+    {
+      "number": 2021,
+      "word": "SHINY",
+      "date": "2026-12-31"
     }
   ]
 }
