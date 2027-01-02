@@ -1,6 +1,6 @@
 {
-  "updatedThrough": 2022,
-  "updatedThroughDate": "2027-01-01",
+  "updatedThrough": 2023,
+  "updatedThroughDate": "2027-01-02",
   "answers": [
     {
       "number": 0,
@@ -10136,6 +10136,11 @@
       "number": 2022,
       "word": "LYRIC",
       "date": "2027-01-01"
+    },
+    {
+      "number": 2023,
+      "word": "CORPS",
+      "date": "2027-01-02"
     }
   ]
 }
